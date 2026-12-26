@@ -6,7 +6,7 @@ Calcula, sobre un modelo de terreno, en qué hondonadas sin salida se empozaría
 
 ## Probarlo
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MiguelON18/cuencas-ciegas/blob/main/cuencas_ciegas_colab.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anserber/cuencas-ciegas/blob/main/cuencas_ciegas_colab.ipynb)
 
 1. Abre el cuaderno con el botón de arriba. Necesitas una cuenta de Google.
 2. Pulsa `Ejecutar todo`. Sin cambiar nada, corre con un terreno inventado.
