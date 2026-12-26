@@ -4,12 +4,16 @@ Calcula, sobre un modelo de terreno, en qué hondonadas sin salida se empozaría
 
 **No es un mapa oficial de riesgo, una alerta ni un pronóstico.** El orden calculado para La Unión no está comprobado con agua observada.
 
+![Mapa de La Unión con las hondonadas según el agua necesaria para cubrirlas](resultados/mapa_la_union.png)
+
+El mapa de la publicación usa los mismos datos y añade fotos satelitales de Esri, que no se redistribuyen aquí. También hay [gráficos de lluvia y agua necesaria](resultados/graficos_la_union.png).
+
 ## Probarlo
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anserber/cuencas-ciegas/blob/main/cuencas_ciegas_colab.ipynb)
 
 1. Abre el cuaderno con el botón de arriba. Necesitas una cuenta de Google.
-2. Pulsa `Ejecutar todo`. Sin cambiar nada, corre con un terreno inventado.
+2. Pulsa `Ejecutar todo`. Primero dibuja el mapa y los gráficos de La Unión con los resultados ya calculados. Después corre el cálculo con un terreno inventado, de hoyos redondos, solo para comprobar que funciona.
 3. Para usar tu terreno, sube un GeoTIFF en metros y escribe su nombre en `TERRENO`.
 
 No necesita GPU. En tu computadora: `pip install -r requirements.txt jupyter`.
@@ -26,9 +30,12 @@ El cuaderno da casi los mismos milímetros que el ejercicio original en diez de 
 
 | Archivo | Contenido |
 |---|---|
-| `cuencas_ciegas_colab.ipynb` | Cuaderno completo; no necesita los demás archivos |
+| `cuencas_ciegas_colab.ipynb` | Cuaderno completo; descarga de aquí los resultados de La Unión que dibuja |
 | `llenado.py` | El cálculo: escurrimiento, llenado, rebose y unión de hondonadas |
 | `resultados/la_union_orden_de_llenado.csv` | Las once hondonadas del ejercicio, con su rango y el caso con absorción supuesta |
+| `resultados/la_union_mm_para_30cm.png` | Agua escurrida (mm) con que cada punto del suelo llega a 30 cm; 0 = no aplica. Píxel de 1,51 m, EPSG:32717 |
+| `resultados/la_union_relieve.png` | Sombra del relieve para el fondo del mapa; no contiene cotas |
+| `resultados/mapa_la_union.png`, `graficos_la_union.png` | Las figuras que dibuja el cuaderno |
 | `resultados/bernal_lluvia_maxima_5_dias.csv` | Lluvia máxima en 5 días por temporada, estación Bernal |
 
 La absorción supuesta: escurre 90 % en techos, 70 % en suelo urbano y 30 % en campo. El cuaderno no incluye ese caso.
